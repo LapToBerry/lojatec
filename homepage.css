@@ -1,0 +1,122 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    font-family: 'Arial', sans-serif;
+    background-color: #ffffff; 
+    color: #1e1e1e; 
+}
+
+.header {
+    background-color: #1e1e1e;
+    padding: 15px 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 2px solid #950606;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.header h1 {
+    color: #950606;
+    font-size: 24px;
+}
+
+.header nav a {
+    color: #ffffff;
+    text-decoration: none;
+    margin-left: 20px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.header nav a:hover {
+    color: #950606;
+}
+.container {
+    max-width: 1200px;
+    margin: 20px auto;
+    padding: 0 20px;
+}
+.container h2 {
+    text-align: center;
+    color: #950606;
+    margin-bottom: 30px;
+}
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+}
+.product-card {
+    background-color: #f5f5f5;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.product-card:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 20px rgba(255, 0, 0, 0.6);
+}
+
+.product-card img {
+    width: 100%;
+    display: block;
+}
+
+/* Informações do produto */
+.product-info {
+    padding: 15px;
+    text-align: center;
+}
+
+.product-info h3 {
+    margin-bottom: 10px;
+    color: #950606;
+    font-size: 18px;
+}
+
+.product-info p {
+    font-size: 14px;
+    margin-bottom: 10px;
+    color: #1e1e1e;
+}
+
+.product-info .price {
+    font-size: 16px;
+    font-weight: bold;
+    color: #950606;
+}
+
+/* Botões */
+button, .btn {
+    background-color: #950606;
+    color: #ffffff;
+    font-weight: bold;
+    padding: 10px 20px;
+    border-radius: 5px;
+    border: none;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover, .btn:hover {
+    background-color: #950606;
+    color: #121212;
+}
+
+/* Responsividade */
+@media (max-width: 600px) {
+    .product-info h3 {
+        font-size: 16px;
+    }
+    .product-info p {
+        font-size: 12px;
+    }
+}
